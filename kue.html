@@ -4,121 +4,179 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Bento Cakes London</title>
-    <!-- Fonts -->
+    <title>Bento Cakes London — Pelatihan Membuat Kue</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..700;1,400..700&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
-    <!-- CSS File -->
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="kue.css">
 </head>
 
 <body>
+    <div class="ambient-canvas" aria-hidden="true">
+        <span class="ambient-orb orb-rose"></span>
+        <span class="ambient-orb orb-cream"></span>
+        <span class="ambient-orb orb-matcha"></span>
+        <span class="ambient-grain"></span>
+    </div>
 
-    <div class="container">
-
-        <header class="hero-card">
-            <nav class="navbar">
-                            </nav>
+    <main class="container">
+        <header class="glass-card hero-card" id="pelatihan">
+            <nav class="navbar" aria-label="Navigasi utama">
+                <a href="#pelatihan" class="brand">
+                    <span class="brand-name">Bento Cakes</span>
+                    <span class="brand-city">London</span>
+                </a>
+                <div class="nav-links">
+                    <a href="#pelatihan" class="nav-link">Pelatihan</a>
+                    <a href="#mentor" class="nav-link">Mentor</a>
+                    <a href="#sertifikat" class="nav-link">Sertifikat</a>
+                </div>
+                <button type="button" class="btn btn-glass-sm" data-open-modal="register">Daftar</button>
+            </nav>
 
             <div class="hero-top-grid">
                 <div class="hero-title-box">
+                    <p class="eyebrow">Masterclass London &middot; Komunitas Penutur Bahasa Rusia</p>
                     <h1 class="hero-title">
-                        <span class="italic">Buat kue mu sendiri<br>Dengan ikutan pelatihan membuat kue</span>
+                        <span class="italic">Buat kuemu sendiri</span><br>
+                        dengan ikutan pelatihan membuat kue
                     </h1>
                 </div>
             </div>
 
-
             <div class="hero-bottom-grid">
-                <div class="hero-img-box-1">
-                    <img src="cake berry.jpeg" alt="Kotak bento cake">
-                </div>
+                <figure class="media-frame hero-img-box-1">
+                    <img src="cake berry.jpeg" alt="Kue lapis krim stroberi di atas piring keramik">
+                </figure>
+
                 <div class="hero-desc-box">
                     <p class="hero-text">
-                        Buat bento cake kreasi Anda sendiri di bawah bimbingan koki kue berpengalaman... dalam suasana hangat bersama komunitas penutur bahasa Rusia di London.
+                        Buat bento cake kreasi Anda sendiri di bawah bimbingan koki kue berpengalaman dalam suasana hangat bersama komunitas penutur bahasa Rusia di London.
                     </p>
                     <div class="hero-action-btns">
-                        <button class="btn btn-primary">DAFTAR SEKARANG</button>
-                        <button class="btn btn-outline">HUBUNGI KAMI</button>
+                        <button type="button" class="btn btn-primary" data-open-modal="register">Daftar Sekarang</button>
+                        <button type="button" class="btn btn-glass" data-open-modal="contact">Hubungi Kami</button>
                     </div>
                 </div>
-                <div class="hero-img-box-2">
-                    <img src="matcha.jpeg" alt="Detail potongan kue merah muda">
-                </div>
+
+                <figure class="media-frame hero-img-box-2">
+                    <img src="matcha.jpeg" alt="Potongan kue lapis matcha dengan krim rose">
+                </figure>
             </div>
         </header>
 
-        <section class="mentors-section">
-
-            <div class="mentors-card-left">
+        <section class="mentors-section" id="mentor" aria-label="Profil mentor dan sertifikat">
+            <div class="glass-card mentors-card-left">
                 <div class="mentors-header">
+                    <p class="eyebrow">Tim Pengajar</p>
                     <h2 class="section-title">
-                        <span class="italic">mentor berbakat kami</span>
+                        <span class="italic">Mentor berbakat kami</span>
                     </h2>
                     <p class="section-desc">
-                        Kami adalah tim profesional yang sangat menyukai seni pembuatan kue. Kami mengandakan masterclass pembuatan bento cake di London khusus untuk komunitas penutur bahasa Rusia.
+                        Kami adalah tim profesional yang sangat menyukai seni pembuatan kue. Kami mengadakan masterclass pembuatan bento cake di London khusus untuk komunitas penutur bahasa Rusia.
                     </p>
                 </div>
 
-                <div class="mentor-thumbnails">
-                    <div class="mentor-thumb-card">
-                        <span class="mentor-name">Kristina</span>
-                        <div class="thumb-img-wrapper">
-                            <img src="dilla.jpeg" alt="Kristina">
-                            <button class="arrow-btn" aria-label="Lihat profil">↗</button>
+                <div class="mentor-thumbnails" role="tablist" aria-label="Pilih mentor">
+                    <button type="button" class="mentor-thumb-card is-active" data-mentor="kristina" role="tab" aria-selected="true">
+                        <div class="mentor-thumb-head">
+                            <span class="mentor-name">Kristina</span>
+                            <span class="mentor-role-tag">Pastry Chef</span>
                         </div>
-                    </div>
-                    <div class="mentor-thumb-card">
-                        <span class="mentor-name">Milana</span>
                         <div class="thumb-img-wrapper">
-                            <img src="liana.jpeg" alt="Milana">
-                            <button class="arrow-btn" aria-label="Lihat profil">↗</button>
+                            <img src="dilla.jpeg" alt="Kristina menghias cupcake dengan piping bag">
+                            <span class="arrow-btn" aria-hidden="true">&#8599;</span>
                         </div>
-                    </div>
+                    </button>
+
+                    <button type="button" class="mentor-thumb-card" data-mentor="milana" role="tab" aria-selected="false">
+                        <div class="mentor-thumb-head">
+                            <span class="mentor-name">Milana</span>
+                            <span class="mentor-role-tag">Cake Artist</span>
+                        </div>
+                        <div class="thumb-img-wrapper">
+                            <img src="liana.jpeg" alt="Milana menyiapkan hidangan di meja kerja">
+                            <span class="arrow-btn" aria-hidden="true">&#8599;</span>
+                        </div>
+                    </button>
                 </div>
             </div>
-            <div class="mentors-card-right">
 
-                <div class="mentor-detail-grid">
-                    <div class="mentor-detail-img">
-                        <img src="kue.jpeg" alt="Kristina Pastry Chef">
-                    </div>
+            <div class="glass-card mentors-card-right">
+                <div class="mentor-detail-grid" id="mentorDetail">
+                    <figure class="media-frame mentor-detail-img">
+                        <img src="kue.jpeg" alt="Kreasi kue berry karya Kristina" id="mentorImage">
+                    </figure>
                     <div class="mentor-detail-info">
-                        <h3 class="mentor-title">Kristina</h3>
-                        <p class="mentor-bio">
+                        <h3 class="mentor-title" id="mentorName">Kristina</h3>
+                        <p class="mentor-bio" id="mentorBio">
                             Kenalan dengan Kristina, koki kue kami dengan pengalaman lebih dari 5 tahun. Ia terus memperdalam keahliannya melalui berbagai kursus pastry, termasuk kualifikasi dari institusi ternama Le Cordon Bleu.
                         </p>
-                        <button class="btn btn-secondary">HUBUNGI KAMI</button>
+                        <button type="button" class="btn btn-glass btn-full" data-open-modal="contact">Hubungi Kami</button>
                     </div>
                 </div>
 
-                <div class="certificate-slider">
-                    <div class="certificate-card" id="certificateDisplay">
+                <div class="certificate-slider" id="sertifikat">
+                    <div class="certificate-card" id="certificateDisplay" aria-live="polite">
                         <div class="cert-header" id="certInstitution">LE CORDON BLEU</div>
-                        <div class="cert-title" id="certTitle">SERTIFIKAT</div>
-                        <div class="cert-subtitle" id="certSubtitle">DIBERIKAN KEPADA KRISTINA ATAS KEBERHASILANNYA MENYELESAIKAN MASTERCLASS</div>
+                        <div class="cert-title" id="certTitle">SERTIFIKAT KEUNGGULAN</div>
+                        <div class="cert-subtitle" id="certSubtitle">DIBERIKAN KEPADA KRISTINA ATAS KEBERHASILANNYA MENYELESAIKAN MASTERCLASS BENTO CAKE</div>
                     </div>
 
                     <div class="slider-controls">
-                        <button class="slider-arrow" id="prevBtn" aria-label="Sertifikat sebelumnya">&larr;</button>
-                        <div class="slider-dots" id="dotsContainer">
-                            <span class="dot active"></span>
-                            <span class="dot"></span>
-                            <span class="dot"></span>
-                            <span class="dot"></span>
-                        </div>
-                        <button class="slider-arrow" id="nextBtn" aria-label="Sertifikat selanjutnya">&rarr;</button>
+                        <button type="button" class="slider-arrow" id="prevBtn" aria-label="Sertifikat sebelumnya">&larr;</button>
+                        <div class="slider-dots" id="dotsContainer" role="tablist" aria-label="Navigasi sertifikat"></div>
+                        <button type="button" class="slider-arrow" id="nextBtn" aria-label="Sertifikat selanjutnya">&rarr;</button>
                     </div>
                 </div>
+            </div>
+        </section>
+    </main>
 
+    <div class="modal-backdrop" id="actionModal" hidden aria-hidden="true">
+        <div class="glass-card modal-panel" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+            <div class="modal-head">
+                <div>
+                    <p class="eyebrow" id="modalEyebrow">Bento Cakes London</p>
+                    <h2 class="modal-title" id="modalTitle">Daftar Masterclass</h2>
+                </div>
+                <button type="button" class="modal-close" id="closeModalBtn" aria-label="Tutup jendela">&times;</button>
             </div>
 
-        </section>
+            <form class="modal-form" id="modalForm">
+                <div class="form-field">
+                    <label for="visitorName">Nama Lengkap</label>
+                    <input type="text" id="visitorName" name="name" placeholder="Masukkan nama Anda" required>
+                </div>
 
+                <div class="form-field">
+                    <label for="visitorContact">Email atau WhatsApp</label>
+                    <input type="text" id="visitorContact" name="contact" placeholder="nama@email.com / +44..." required>
+                </div>
+
+                <div class="form-field" id="mentorSelectField">
+                    <label for="preferredMentor">Pilih Mentor</label>
+                    <select id="preferredMentor" name="mentor">
+                        <option value="Kristina">Kristina — Teknik Dekorasi &amp; Krim</option>
+                        <option value="Milana">Milana — Komposisi Rasa &amp; Tekstur</option>
+                    </select>
+                </div>
+
+                <div class="form-field" id="messageField" hidden>
+                    <label for="visitorMessage">Pesan</label>
+                    <textarea id="visitorMessage" name="message" rows="3" placeholder="Tanyakan jadwal kelas, bahan, atau kelas privat..."></textarea>
+                </div>
+
+                <div class="modal-feedback" id="modalFeedback" hidden></div>
+
+                <div class="modal-actions">
+                    <button type="button" class="btn btn-glass" id="cancelModalBtn">Batal</button>
+                    <button type="submit" class="btn btn-primary" id="submitModalBtn">Kirim Pendaftaran</button>
+                </div>
+            </form>
+        </div>
     </div>
 
-  
     <script src="kue.js"></script>
 </body>
 
